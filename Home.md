@@ -7,3 +7,7 @@ Welcome to the ECE657A-Data-Modelling wiki!
 
 - how to correctly over/undersample
   - https://beckernick.github.io/oversampling-modeling/
+
+
+- EDA
+https://www.kaggle.com/drdivya/santandar-baseline-model-light-gbm
